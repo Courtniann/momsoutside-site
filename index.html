@@ -22,23 +22,26 @@
 body{margin:0} img{max-width:100%} [hidden]{display:none!important}
 /* Layout: a moody invitation suite. Wine paper, blush ink, hairline frames, tall Didone-style caps with a cornflower signature script crossing them. One look for every viewer. */
 :root {
-  --paper: #2A0B13;
-  --paper-2: #3D1019;
-  --ink: #F8DCE3;
-  --ink-soft: #EBCFD6;
-  --accent: #98A8D9;
+  --paper: #FCF3EF; /* Dec 1: light page (option F), was #2A0B13 */
+  --paper-2: #F6D9DF;
+  --ink: #5A1427;
+  --ink-soft: #4B1A26;
+  --accent: #4F64A8;
   --olive: #B4A64B;
-  --seal: #98A8D9;
-  --pop: #C99A3E; /* antique gold (Nov 25), was orange */
-  --rule: rgba(248, 220, 227, .26);
-  --on-ink: #4A1423;
+  --seal: #4F64A8;
+  --pop: #9C6B1E; /* antique gold (Nov 25), was orange */
+  --rule: rgba(90, 20, 39, .22);
+  --on-ink: #FCF3EF;
   --display: "Italiana", "Didot", "Bodoni 72", Georgia, serif;
   --script: "Allison", "Snell Roundhand", cursive;
   --script-read: var(--script);
   --body: "Radley", "Baskerville", Georgia, serif;
   --label: "Tenor Sans", "Avenir Next", "Futura", system-ui, sans-serif;
-  color-scheme: dark;
+  color-scheme: light;
 }
+/* Dec 1 (option F): wine kept for the top, the dates, the list signup and the footer */
+.cover, .events, .join, footer { --paper: #2A0B13; --paper-2: #3D1019; --ink: #F8DCE3; --ink-soft: #EBCFD6; --accent: #98A8D9; --seal: #98A8D9; --pop: #C99A3E; --rule: rgba(248, 220, 227, .26); --on-ink: #4A1423; background: var(--paper); color: var(--ink-soft); color-scheme: dark; }
+.mast { --paper: #2A0B13; } /* green menu keeps its dark wine lettering */
 .script, .invite .no { color: var(--accent) !important; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
