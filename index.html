@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moms Outside</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Small, hosted evenings for every kind of mom in Columbus, Ohio. Come alone. Leave with your people.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moms Outside">
+<meta property="og:description" content="Small, hosted evenings for every kind of mom in Columbus, Ohio. Come alone. Leave with your people.">
+<meta property="og:image" content="https://momsoutside.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Allison&family=Tenor+Sans&family=Radley:ital@0;1&display=swap">
+<style>
+body{margin:0} img{max-width:100%} [hidden]{display:none!important}
+/* Layout: a moody invitation suite. Wine paper, blush ink, hairline frames, tall Didone-style caps with a cornflower signature script crossing them. One look for every viewer. */
+:root {
+  --paper: #2A0B13;
+  --paper-2: #3D1019;
+  --ink: #F8DCE3;
+  --ink-soft: #EBCFD6;
+  --accent: #98A8D9;
+  --olive: #B4A64B;
+  --seal: #98A8D9;
+  --pop: #C99A3E; /* antique gold (Nov 25), was orange */
+  --rule: rgba(248, 220, 227, .26);
+  --on-ink: #4A1423;
+  --display: "Italiana", "Didot", "Bodoni 72", Georgia, serif;
+  --script: "Allison", "Snell Roundhand", cursive;
+  --script-read: var(--script);
+  --body: "Radley", "Baskerville", Georgia, serif;
+  --label: "Tenor Sans", "Avenir Next", "Futura", system-ui, sans-serif;
+  color-scheme: dark;
+}
+.script, .invite .no { color: var(--accent) !important; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--paper); color: var(--ink-soft); font-family: var(--body); font-size: 18px; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; color: var(--ink); margin: 0; line-height: 1; text-wrap: balance; letter-spacing: .04em; }
+p { margin: 0; }
+a { color: var(--ink); }
+.cap { font-family: var(--label); font-size: 13px; letter-spacing: .32em; text-transform: uppercase; color: var(--ink); }
+.script { font-family: var(--script); font-weight: 400; letter-spacing: 0; text-transform: none; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+/* Masthead */
+.mast { background: var(--olive); }
+.mast .cap, .mast nav a { color: var(--paper); }
+.mast :focus-visible { outline-color: var(--paper); }
+.mast .wrap { display: flex; justify-content: center; align-items: center; padding-block: 0; }
+.mast nav { display: flex; gap: 8px 30px; flex-wrap: wrap; justify-content: center; }
+.mast nav a { display: inline-block; padding-block: 12px; font-family: var(--label); text-decoration: none; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; }
+.mast nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+/* Cover */
+.cover { padding-block: 56px 72px; text-align: center; }
+.lockup { position: relative; display: inline-block; margin-top: 18px; }
+.lockup h1 { font-size: clamp(88px, 19vw, 220px); letter-spacing: .06em; padding-left: .06em; }
+.lockup .script { position: absolute; right: -2%; bottom: -.35em; font-size: clamp(64px, 13vw, 150px); color: var(--ink); line-height: 1; transform: translateX(max(-2.05vw, -26px)) rotate(-6deg); }
+.cover .promise { font-family: var(--script); color: var(--accent); font-size: clamp(38px, 7vw, 64px); line-height: 1.1; margin-top: 52px; text-wrap: balance; }
+.cover .lede { max-width: 40ch; margin: 88px auto 0; font-size: clamp(17px, 2vw, 19px); }
+.cover .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 30px; font-family: var(--label); font-size: 13px; letter-spacing: .3em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--ink); cursor: pointer; transition: background .2s ease, color .2s ease; }
+.btn-solid { background: var(--pop); border-color: var(--pop); color: var(--paper); }
+.btn-solid:hover { background: transparent; color: var(--pop); }
+.btn-line { background: transparent; color: var(--ink); }
+.btn-line:hover { background: var(--ink); color: var(--on-ink); }
+
+.issue { display: flex; justify-content: center; gap: 18px; align-items: center; flex-wrap: wrap; }
+.issue span + span::before { content: ""; display: inline-block; width: 28px; height: 1px; background: var(--rule); vertical-align: middle; margin-right: 18px; }
+
+/* Welcome */
+.familiar { padding-block: 72px 80px; text-align: center; border-top: 1px solid var(--rule); }
+.familiar .cap { color: var(--pop); }
+.feel { list-style: none; max-width: 760px; margin: 28px auto 0; padding: 0; }
+.feel li { font-family: var(--display); font-size: clamp(22px, 3vw, 32px); line-height: 1.3; letter-spacing: .02em; padding: 18px 0; border-bottom: 1px solid var(--rule); text-wrap: balance; }
+.feel li:last-child { border-bottom: 0; }
+.familiar .then { font-family: var(--display); font-size: clamp(28px, 4vw, 44px); margin-top: 26px; }
+.familiar .then .script { font-size: 1.3em; margin-left: .15em; }
+.rules { max-width: 62ch; margin: 12px 0 0; padding-left: 1.1em; display: grid; gap: 10px; }
+.rules b { font-weight: 700; color: var(--ink); }
+.welcome { background: var(--paper-2); padding-block: 84px; text-align: center; }
+.welcome h2 { font-size: clamp(40px, 6vw, 72px); }
+.welcome h2 .script { display: block; font-size: 1.25em; margin-top: -.12em; }
+.roll { max-width: 860px; margin: 40px auto 0; font-family: var(--display); color: var(--ink); font-size: clamp(24px, 3.4vw, 38px); line-height: 1.5; letter-spacing: .04em; }
+.roll span { white-space: nowrap; }
+.roll i { font-style: normal; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--seal); margin: 0 .55em; vertical-align: middle; }
+.welcome p.note { margin-top: 32px; }
+
+/* Invitations */
+.events { padding-block: 92px; }
+.sec-head { text-align: center; margin-bottom: 48px; }
+.sec-head .cap, .incl .cap { color: var(--pop); }
+.mast nav a:hover, .mast nav a:focus-visible { text-decoration-color: var(--pop); text-decoration-thickness: 2px; }
+.sec-head h2 { font-size: clamp(44px, 6.5vw, 80px); margin-top: 12px; }
+.invites { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.invite { border: 1px solid var(--ink); padding: 10px; min-width: 0; }
+.invite-in { border: 1px solid var(--rule); padding: 40px 32px 34px; text-align: center; height: 100%; display: flex; flex-direction: column; gap: 18px; }
+.invite .no { font-family: var(--script); font-size: 46px; line-height: .8; color: var(--ink); }
+.invite h3 { font-size: clamp(34px, 4vw, 46px); }
+.invite .date { font-family: var(--label); font-size: 17px; line-height: 1.7; color: var(--accent); letter-spacing: .05em; }
+.invite .place { font-size: 15px; }
+.invite .incl { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding-block: 16px; }
+.invite .incl ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 2px; font-size: 16px; }
+.invite .price { font-family: var(--display); font-size: 40px; color: var(--ink); line-height: 1; font-variant-numeric: lining-nums; }
+.invite .price small { display: block; font-family: var(--body); font-size: 14px; letter-spacing: .04em; margin-top: 10px; color: var(--ink-soft); }
+.invite .actions { display: grid; gap: 10px; margin-top: auto; }
+.invite .btn { width: 100%; }
+
+/* How */
+.how { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding-block: 72px; }
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; counter-reset: s; }
+.steps li { padding: 0 28px; text-align: center; counter-increment: s; }
+.steps li + li { border-left: 1px solid var(--rule); }
+.steps li::before { content: counter(s, upper-roman); display: block; font-family: var(--display); font-size: 30px; color: var(--ink); margin-bottom: 6px; }
+.steps h3 { font-size: 30px; margin-bottom: 10px; }
+
+.flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+.flow li { padding: 0 20px; text-align: center; }
+.flow li + li { border-left: 1px solid var(--rule); }
+.flow .t { display: block; font-family: var(--label); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.flow h3 { font-size: 26px; margin-bottom: 8px; }
+.flow p { font-size: 16px; }
+.note-c { text-align: center; margin-top: 40px; }
+@media (max-width: 900px) { .flow { grid-template-columns: 1fr; gap: 28px; } .flow li + li { border-left: 0; border-top: 1px solid var(--rule); padding-top: 26px; } }
+/* Ticket */
+.ticket-incl { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding-block: 56px; text-align: center; }
+.ticket-incl .price { font-family: var(--display); font-size: clamp(40px, 6vw, 64px); color: var(--ink); line-height: 1; margin-top: 10px; }
+.ticket-incl .price .script { color: var(--accent); font-size: .8em; margin-left: 6px; }
+.incl-row { list-style: none; padding: 0; margin: 34px 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.incl-row li { padding: 0 16px; }
+.incl-row li + li { border-left: 1px solid var(--rule); }
+.incl-row h3 { font-size: 24px; margin-bottom: 6px; }
+.incl-row p { font-size: 15px; }
+@media (max-width: 900px) { .incl-row { grid-template-columns: 1fr 1fr; gap: 24px 0; } .incl-row li + li { border-left: 0; } .incl-row li:last-child { grid-column: 1 / -1; } }
+/* Host */
+.host { padding-block: 92px; }
+.host-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; }
+.portrait { border: 1px solid var(--ink); padding: 10px; max-width: 380px; width: 100%; justify-self: center; }
+.portrait-in { border: 1px solid var(--rule); aspect-ratio: 4 / 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; background: var(--paper-2); }
+.portrait .mono { font-family: var(--display); font-size: 120px; color: var(--ink); line-height: 1; }
+.portrait .scr { font-family: var(--script); color: var(--accent); font-size: 54px; line-height: 1; transform: rotate(-6deg); margin-top: -18px; }
+.host h2 { font-size: clamp(44px, 6vw, 72px); margin-top: 12px; }
+.host h2 .script { display: block; font-size: 1.1em; margin-top: -.1em; }
+.host p.body { margin-top: 18px; max-width: 54ch; }
+.host .facts { list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 10px 26px; font-family: var(--label); font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--ink); }
+.host .facts li::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-right: 10px; vertical-align: middle; }
+@media (max-width: 820px) { .host-grid { grid-template-columns: 1fr; gap: 40px; } .host { padding-block: 60px; } }
+/* Join */
+.join { padding-block: 92px; }
+.join-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.join h2 { font-size: clamp(44px, 6vw, 74px); }
+.join h2 .script { display: block; font-size: 1.2em; margin-top: -.1em; }
+.join p.sub { margin-top: 20px; max-width: 38ch; }
+form { border: 1px solid var(--ink); padding: 10px; }
+.form-in { border: 1px solid var(--rule); padding: 30px; display: grid; gap: 18px; }
+.field { display: grid; gap: 4px; }
+.field label, fieldset legend { font-family: var(--label); font-size: 13px; letter-spacing: .28em; text-transform: uppercase; color: var(--ink); }
+input[type="text"], input[type="email"] { font: inherit; font-size: 17px; padding: 10px 2px; border: 0; border-bottom: 1px solid var(--ink); background: transparent; color: var(--ink); width: 100%; border-radius: 0; }
+input[type="text"]:focus-visible, input[type="email"]:focus-visible { outline: none; border-bottom-width: 2px; }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+fieldset legend { margin-bottom: 8px; }
+.check { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; cursor: pointer; }
+.check input { width: 18px; height: 18px; margin-top: 4px; accent-color: var(--ink); }
+form .btn { width: 100%; letter-spacing: .2em; }
+.form-note { font-size: 14px; text-align: center; }
+.form-msg { font-size: 16px; padding: 12px 14px; border: 1px solid var(--ink); color: var(--ink); text-align: center; }
+.hidden-field { position: absolute; left: -9999px; }
+
+/* FAQ */
+.faq { background: var(--paper-2); padding-block: 84px; }
+.faq-list { max-width: 760px; margin: 0 auto; }
+details { border-top: 1px solid var(--rule); padding-block: 20px; }
+details:last-child { border-bottom: 1px solid var(--rule); }
+summary { cursor: pointer; font-family: var(--display); font-size: 26px; color: var(--ink); letter-spacing: .03em; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-family: var(--body); font-size: 22px; }
+details[open] summary::after { content: "−"; }
+details p { margin-top: 10px; max-width: 58ch; }
+
+/* Footer */
+footer { padding-block: 64px 48px; text-align: center; }
+footer .lockup h2 { font-size: clamp(54px, 10vw, 96px); letter-spacing: .06em; }
+footer .lockup .script { position: absolute; right: -4%; bottom: -.38em; font-size: clamp(42px, 7vw, 68px); color: var(--ink); transform: translateX(-.15em) rotate(-6deg); }
+footer .meta { margin-top: 28px; display: grid; gap: 8px; font-size: 14px; }
+footer .f-rule { width: 190px; height: 1px; background: var(--olive); margin: 46px auto 12px; }
+footer .f-tag { letter-spacing: .34em; }
+footer .f-seal { display: block; width: 112px; height: 112px; margin: 40px auto 0; }
+footer .f-seal text { font-family: var(--label); }
+
+@media (max-width: 820px) {
+  .invites, .join-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; gap: 32px; }
+  .steps li + li { border-left: 0; border-top: 1px solid var(--rule); padding-top: 28px; }
+  .cover { padding-block: 40px 56px; }
+  .cover .promise { margin-top: 40px; }
+  .cover .lede { margin-top: 64px; }
+  .welcome, .events, .join, .faq { padding-block: 60px; }
+  .roll span { white-space: normal; }
+}
+@media (max-width: 480px) {
+  .mast nav { gap: 0 12px; flex-wrap: nowrap; }
+  .mast nav a { font-size: 12px; letter-spacing: .06em; white-space: nowrap; }
+  .mast nav a.wide-only { display: none; }
+  .issue { flex-direction: column; gap: 6px; letter-spacing: .18em; font-size: 12px; }
+  .issue span + span::before { display: none; }
+  .invite-in { padding: 30px 20px 26px; }
+  .form-in { padding: 22px; }
+  .lockup .script { right: -4%; }
+}
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--pop); color: var(--paper); border: 0; text-decoration: none; font-family: var(--label); font-size: 20px; line-height: 1; box-shadow: 0 6px 18px rgba(0,0,0,.35); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .25s ease, transform .25s ease, visibility .25s; z-index: 20; }
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+/* script: Allison everywhere, incl. logo (her pick, Nov 25) */
+.script, .cover .promise, .invite .no, .portrait .scr { font-family: var(--script); -webkit-text-stroke: .012em currentColor; letter-spacing: .01em; }
+/* logo (Nov 25): Allison "Outside", 85% of MOMS, starts past the M, 11deg tilt */
+.lockup .script { -webkit-text-stroke: .01em currentColor; letter-spacing: 0; right: -15% !important; bottom: -.33em; transform: rotate(-11deg) !important; font-size: clamp(75px, 16.2vw, 188px); }
+footer .lockup .script { font-size: clamp(46px, 8.5vw, 82px); }
+.lockup { translate: -8.5% 0; }
+/* gold type is drawn heavier so thin Tenor Sans reads clearly */
+.familiar .cap, .sec-head .cap, .incl .cap, .btn-solid { -webkit-text-stroke: .5px currentColor; } /* shifts by half the script overhang so the pair is optically centered */
+.cover .promise { font-size: clamp(50px, 9vw, 88px); line-height: 1.05; }
+.invite .no { font-size: 64px; }
+.portrait .scr { font-size: 72px; }
+h2 .script { font-size: 1.15em; }
+.welcome h2 .script { font-size: 1.5em; margin-top: -.12em; }
+.familiar .then .script { font-size: 1.6em; }
+.ticket-incl .price .script { font-size: 1.05em; }
+/* readability pass: body copy at 16px+, labels 14px with tighter tracking */
+.cap { font-size: 14px; letter-spacing: .22em; }
+.btn { font-size: 14px; letter-spacing: .2em; }
+@media (min-width: 640px) { .mast nav a { font-size: 13px; } }
+.flow .t { font-size: 13px; }
+.invite .incl li + li { margin-top: 8px; }
+.incl-row p, .invite .place, .invite .price small, .form-note, footer .meta p, footer .meta a { font-size: 16px; }
+/* perks: fourth-night discount, early access, pay it forward, drawing */
+.perks { border-top: 1px solid var(--rule); padding-block: 72px; text-align: center; }
+.perk-row { list-style: none; padding: 0; margin: 34px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.perk-row li { padding: 0 20px; }
+.perk-row li + li { border-left: 1px solid var(--rule); }
+.perk-row .k { white-space: nowrap; font-family: var(--label); font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--pop); -webkit-text-stroke: .5px currentColor; margin: 0 0 8px; }
+.perk-row h3 { font-size: 28px; margin-bottom: 8px; }
+.perk-row p { font-size: 16px; }
+.perk-row a { color: var(--ink); text-underline-offset: 3px; white-space: nowrap; }
+.perk-cta { margin-top: 36px; }
+@media (max-width: 900px) { .perk-row { grid-template-columns: 1fr 1fr; gap: 32px 0; } .perk-row li:nth-child(odd) { border-left: 0; } }
+@media (max-width: 560px) { .perk-row { grid-template-columns: 1fr; gap: 0; } .perk-row li { border-left: 0 !important; padding: 26px 4px; } .perk-row li + li { border-top: 1px solid var(--rule); } }
+.insider-tease { max-width: 640px; margin: 48px auto 0; padding: 30px 24px; border: 1px solid var(--rule); }
+.insider-tease .k { font-family: var(--label); font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--pop); -webkit-text-stroke: .5px currentColor; margin: 0 0 8px; }
+.insider-tease h3 { font-size: 32px; margin-bottom: 10px; }
+.insider-tease h3 .script { color: var(--accent); font-size: 1.1em; margin-left: 6px; }
+.insider-tease p { font-size: 16px; }
+</style>
+
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#events">Meetups</a>
+      <a href="#host">Your host</a>
+      <a href="#expect">What to expect</a>
+      <a href="#faq" class="wide-only">Questions</a>
+      <a href="#join">Join</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="cover">
+    <div class="wrap">
+      <p class="cap issue"><span>Est. 2026</span><span>Fourth Wednesday of every month</span></p>
+      <div class="lockup">
+        <h1>MOMS</h1>
+        <span class="script" aria-hidden="true">Outside</span>
+      </div>
+      <p class="lede">Get dressed, get out of the house, and find your people. Small, hosted evenings for every kind of mom in Columbus, built for real conversation and friendships that last past the night.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#events">See the dates</a>
+        <a class="btn btn-line" href="#join">Join the list</a>
+      </div>
+      <p class="promise">Come alone. Leave with your people.</p>
+    </div>
+  </section>
+
+  <section class="familiar" aria-labelledby="familiar-h">
+    <div class="wrap">
+      <p class="cap" id="familiar-h">Sound familiar?</p>
+      <ul class="feel">
+        <li>Your group chat is all carpool and practice times.</li>
+        <li>Your friends are mostly your kids' friends' moms.</li>
+        <li>You can't remember the last time you got dressed just for you.</li>
+        <li>You'd love a night out, but planning one feels like another job.</li>
+      </ul>
+      <p class="then">Then this night is <span class="script">for you.</span></p>
+    </div>
+  </section>
+
+  <section class="welcome" id="welcome">
+    <div class="wrap">
+      <h2>Every kind of mom is <span class="script">welcome</span></h2>
+      <p class="roll">
+        <span>Moms</span><i></i><span>Stepmoms</span><i></i><span>Dog moms</span><i></i><span>Plant moms</span><i></i><span>Bonus moms</span><i></i><span>Moms-to-be</span><i></i><span>Cat moms</span><i></i><span>Adoptive moms</span><i></i><span>Foster moms</span><i></i><span>Boy moms</span><i></i><span>Girl moms</span><i></i><span>Grandmas</span>
+      </p>
+      <p class="note">If you call yourself a mom, you're in. Come as overdressed as you like.</p>
+      <p class="note">Making friends as a grown woman is hard. Life gets full, friendships drift, and it feels awkward to start over. So we do the hard part for you: a host who introduces you, a small table, one good question, and the same faces month after month. Come alone. Leave with your people.</p>
+    </div>
+  </section>
+
+  <section class="ticket-incl" id="ticket">
+    <div class="wrap">
+      <p class="cap">What your ticket includes</p>
+      <p class="price">$45 <span class="script">a night to find your people</span></p>
+      <p class="cap" style="margin-top:14px">Limited to 30 moms per meetup</p>
+      <ul class="incl-row">
+        <li><h3>A host</h3><p>Who makes the introductions, so nobody stands alone.</p></li>
+        <li><h3>Small circles</h3><p>Tables of five or six with questions for the season, so you leave knowing names, not just faces.</p></li>
+        <li><h3>A drink on us</h3><p>A glass of wine, a cocktail or a mocktail. A mocktail is always on the list.</p></li>
+        <li><h3>A note from your host</h3><p>First time? There's a handwritten note waiting for you in your zine.</p></li>
+        <li><h3>Two keepsakes</h3><p>The Moms Outside zine, and a postcard to yourself we mail back six months later.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="cap">Fourth Wednesday of every month · second Wednesdays coming soon</p>
+        <h2>You're invited</h2>
+      </div>
+      <div class="invites">
+        <article class="invite">
+          <div class="invite-in">
+            <span class="no" aria-hidden="true">No. 1</span>
+            <h3>Wine &amp; Vision Boards</h3>
+            <p class="date">Wednesday, January 27, 2027<br>7:00 to 9:00 in the evening</p>
+            <p class="place">A cozy private room in Columbus. Venue announced soon.</p>
+            <div class="incl">
+              <p class="cap">Your ticket includes</p>
+              <ul>
+                <li>A glass of wine or a mocktail, on us</li>
+                <li>Small circles on what you want 2027 to feel like</li>
+                <li>A vision card for your dreams this year</li>
+                <li>A seat at The First Table of 2027: every mom at the year's first night is thanked by name in the next zine</li>
+                <li>Food from the menu, if you'd like, ordered on your own</li>
+              </ul>
+            </div>
+            <p class="price">$45<small>$40 early bird for the first 5 moms · 30 seats</small></p>
+            <div class="actions">
+              <a class="btn btn-solid" data-ticket="jan" href="#join">Get tickets</a>
+              <a class="btn btn-line" data-wait="jan" href="#join">Join the waitlist</a>
+            </div>
+          </div>
+        </article>
+        <article class="invite">
+          <div class="invite-in">
+            <span class="no" aria-hidden="true">No. 2</span>
+            <h3>Candlelight Night</h3>
+            <p class="date">Wednesday, February 24, 2027<br>7:00 to 9:00 in the evening</p>
+            <p class="place">A candlelit private room in Columbus. Venue announced soon.</p>
+            <div class="incl">
+              <p class="cap">Your ticket includes</p>
+              <ul>
+                <li>A reserved private room, lit low with candles</li>
+                <li>Small circles by candlelight with questions for slowing down and savoring winter</li>
+                <li>A complimentary cocktail or mocktail</li>
+                <li>Food from the menu, if you'd like, ordered on your own</li>
+              </ul>
+            </div>
+            <p class="price">$45<small>Dress code: wear red or pink · 30 seats</small></p>
+            <div class="actions">
+              <a class="btn btn-solid" data-ticket="feb" href="#join">Get tickets</a>
+              <a class="btn btn-line" data-wait="feb" href="#join">Get reminded</a>
+            </div>
+          </div>
+        </article>
+        <article class="invite">
+          <div class="invite-in">
+            <span class="no" aria-hidden="true">No. 3</span>
+            <h3>Spring Rosé Night</h3>
+            <p class="date">Wednesday, March 24, 2027<br>7:00 to 9:00 in the evening</p>
+            <p class="place">A private room in Columbus. Venue announced soon.</p>
+            <div class="incl">
+              <p class="cap">Your ticket includes</p>
+              <ul>
+                <li>A glass of rosé or a mocktail, on us</li>
+                <li>Fresh florals on every table</li>
+                <li>Small circles with questions about what's new and blooming</li>
+                <li>Food from the menu, if you'd like, ordered on your own</li>
+              </ul>
+            </div>
+            <p class="price">$45<small>Dress code: spring colors · 30 seats</small></p>
+            <div class="actions">
+              <a class="btn btn-solid" data-ticket="mar" href="#join">Get tickets</a>
+              <a class="btn btn-line" data-wait="mar" href="#join">Get reminded</a>
+            </div>
+          </div>
+        </article>
+        <article class="invite">
+          <div class="invite-in">
+            <span class="no" aria-hidden="true">No. 4</span>
+            <h3>The Spring Soirée</h3>
+            <p class="date">Wednesday, April 28, 2027<br>7:00 to 9:00 in the evening</p>
+            <p class="place">Our first big night, in a private room at a Columbus restaurant. Venue announced soon.</p>
+            <div class="incl">
+              <p class="cap">Your ticket includes</p>
+              <ul>
+                <li>Appetizers and a welcome drink, on us</li>
+                <li>A goodie bag for every mom</li>
+                <li>The 2027 Moms Outside pin, one design each year</li>
+                <li>Small circles, and room for up to 50 moms</li>
+              </ul>
+            </div>
+            <p class="price">$75<small>Our quarterly big night · 50 seats</small></p>
+            <div class="actions">
+              <a class="btn btn-solid" data-ticket="apr" href="#join">Get tickets</a>
+              <a class="btn btn-line" data-wait="apr" href="#join">Get reminded</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note-c">May through July dates are announced at the end of March. <a href="#join">Join the list</a> to hear first.</p>
+    </div>
+  </section>
+
+  <section class="perks" id="perks" aria-labelledby="perks-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="cap">Little extras</p>
+        <h2 id="perks-h">The more you come, <span class="script">the better it gets</span></h2>
+      </div>
+      <ul class="perk-row">
+        <li><p class="k">4th night</p><h3>20% off</h3><p>Your fourth meetup is $36 instead of $45. We'll email your code.</p></li>
+        <li><p class="k">After that</p><h3>First dibs</h3><p>From your fourth night on, you get tickets to every new date 24 hours before they go public.</p></li>
+        <li><p class="k">Pay it forward</p><h3>Send a mom</h3><p>Add $5 at checkout to help another mom come. Need a seat this month? <a href="mailto:hello@momsoutside.com?subject=seat">Email us</a> with the word "seat."</p></li>
+        <li><p class="k">Big nights</p><h3>4 free seats</h3><p>Before each big night, we draw 4 moms from the email list for a free seat. No purchase needed. <a href="#drawing-rules">See the rules</a>.</p></li>
+      </ul>
+      <div class="insider-tease">
+        <p class="k">Coming in April</p>
+        <h3>The Insider <span class="script">$15 a month</span></h3>
+        <p>A letter from Courtni in your mailbox each month, with journal prompts, a Go Be Too Much list, a collectible sticker, and tickets 48 hours before anyone else. Join the list to hear when it opens.</p>
+      </div>
+      <div class="perk-cta"><a class="btn btn-line" href="#join">Join the list</a></div>
+    </div>
+  </section>
+
+  <section class="host" id="host">
+    <div class="wrap host-grid">
+      <div class="portrait"><div class="portrait-in" role="img" aria-label="Courtni monogram"><span class="mono">C</span><span class="scr">Courtni</span></div></div>
+      <div>
+        <p class="cap">About your host</p>
+        <h2>Hi, I'm Courtni <span class="script">nice to meet you</span></h2>
+        <p class="body">I've been called too much my whole life: too loud, too silly, too much hair. Somewhere along the way I decided that was a gift. I'm a wife, a mom, a chronically overdressed woman with a 9-to-5, and I wear heels to the grocery store.</p>
+        <p class="body">I started Moms Outside because so many of us spend our days making life happen for everyone else, and we rarely get a reason to put on the good outfit and leave the house for ourselves. This is that reason, and a table where you'll find your people and keep them.</p>
+        <ul class="facts"><li>Columbus, Ohio</li><li>Chronically overdressed</li><li>@courtnidiscovrs</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="expect">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="cap">At every meetup</p>
+        <h2>What to expect</h2>
+      </div>
+      <ol class="flow">
+        <li><span class="t">Arrive</span><h3>Check in</h3><p>Grab your name tag and meet your host. Your complimentary drink is on its way.</p></li>
+        <li><span class="t">7:20</span><h3>Welcome</h3><p>A few words from your host so nobody's a stranger. Come alone; most moms do.</p></li>
+        <li><span class="t">7:30</span><h3>Small circles</h3><p>Tables of five or six with questions for the season: what you're savoring, what you're dreaming about, what you want more of. Halfway through, we switch tables once, so you meet about ten moms.</p></li>
+        <li><span class="t">8:30</span><h3>A quiet moment</h3><p>Write your time-capsule postcard and the reflection pages in your zine: a few minutes to think, savor and dream.</p></li>
+        <li><span class="t">On your way out</span><h3>The zine</h3><p>Take home the Moms Outside zine, with journal prompts and pages to savor, reflect and dream.</p></li>
+      </ol>
+      <p class="note-c">Every meetup runs 7:00 to 9:00 PM on the fourth Wednesday of the month, after dinner and bedtime. A second Wednesday each month is coming soon; join the list to hear first. Eat at home or order from the menu, no pressure either way. Overdressed is always welcome.</p>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap join-grid">
+      <div>
+        <p class="cap">The list</p>
+        <h2 style="margin-top:12px">Hear about new dates <span class="script">first</span></h2>
+        <p class="sub">First word on new dates as soon as they're booked, and the waitlist for sold-out meetups. Plus, before each big night, we draw 4 moms from the list to win a free seat.</p>
+      </div>
+      <form name="waitlist" method="POST" data-netlify="true" netlify-honeypot="company" id="waitlist-form">
+        <div class="form-in">
+          <input type="hidden" name="form-name" value="waitlist">
+          <p class="hidden-field"><label for="company">Leave this empty</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></p>
+          <div class="field">
+            <label for="first-name">First name</label>
+            <input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <input type="hidden" name="events" value="All dates">
+          <button class="btn btn-solid" type="submit" id="join-btn">Keep me in the loop</button>
+          <p class="form-msg" id="form-msg" role="status" hidden></p>
+          <p class="form-note">Only Moms Outside news. Unsubscribe anytime.</p>
+          <p class="form-note">Big-night drawing: no purchase needed, and everyone on the list has the same odds. Winners must be 21 or older and are drawn by email two weeks before the night. <a href="#drawing-rules">See the rules</a>.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="cap">Before you come</p>
+        <h2>Good questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>What does my ticket include?</summary><p>Two hours with a host, small conversation circles with that month's questions, a complimentary drink, the Moms Outside zine (with a handwritten note if it's your first time), and a time-capsule postcard we mail back to you six months later.</p></details>
+        <details><summary>Do I need to know anyone?</summary><p>No. Most moms come alone the first time. We start with introductions so nobody stands in a corner.</p></details>
+        <details><summary>Can I bring my kids?</summary><p>No kids, babies included. Meetups are 21 and up, so you get a real break. Moms-to-be are welcome, and bringing a mom friend is encouraged.</p></details>
+        <details><summary>Will I be on camera?</summary><p>Courtni sometimes films meetups for her channel. You choose at check-in. If you'd rather not be filmed, you get a sticker and stay out of every shot.</p></details>
+        <details><summary>Is the room accessible?</summary><p>Each event lists whether the room has stairs or an elevator once the venue is booked. Tell us at checkout anything that would help you feel comfortable, or email us before you buy, and we'll check with the venue for you.</p></details>
+        <details><summary>What if I can't make it?</summary><p>You can pass your ticket to a friend or move it to the next date, up to 48 hours before the meetup.</p></details>
+        <details><summary>Can I get a refund?</summary><p>If we ever move a meetup (we need at least 12 moms to host), you get a full refund or a seat on the new date, your choice. Up to 48 hours before, you can transfer your ticket or move it to next month. Within 48 hours, tickets can't be refunded, because your drink and keepsakes are already ordered.</p></details>
+        <details><summary>I don't drink. Is that okay?</summary><p>Of course. Every meetup has a mocktail or a coffee drink on the menu, so pregnant, nursing and sober moms (and anyone who just has to drive home) are covered. Your drink is included either way.</p></details>
+        <details><summary>Are there house rules?</summary><p>Just a few. Be kind and include the mom sitting alone. No selling, recruiting or business pitches, so this stays a night off for everyone. Respect the no-photo stickers. And yes, overdressed is always welcome.</p></details>
+        <details><summary>What happens if I keep coming?</summary><p>Your fourth meetup is 20% off ($36 instead of $45), and from then on you get tickets to every new date 24 hours before they go public. Come to a big night and you take home that year's "She's been outside." pin.</p></details>
+        <details id="drawing-rules"><summary>How does the big-night drawing work?</summary>
+          <p>Before each big night, we give away 4 free seats to moms on our email list. These are the official rules.</p>
+          <ul class="rules">
+            <li><b>No purchase needed.</b> Buying a ticket doesn't improve your chances.</li>
+            <li><b>Who can enter:</b> US residents 21 or older who can attend the big night in Columbus, Ohio. The host and her household can't win.</li>
+            <li><b>How to enter:</b> join the Moms Outside email list at momsoutside.com. Joining is free, and you can unsubscribe anytime. One entry per person, no matter how many times you sign up.</li>
+            <li><b>When:</b> for The Spring Soir&eacute;e on April 28, 2027, entries close at 11:59 PM Eastern on April 13, 2027, and winners are drawn April 14, 2027. For later big nights, entries close 15 days before the night, and we'll email the dates.</li>
+            <li><b>How winners are picked:</b> 4 winners, drawn at random from all eligible entries. Odds depend on how many moms enter.</li>
+            <li><b>The prize:</b> one free ticket to that big night ($75 value). It can't be transferred or swapped for cash. Anything beyond what the ticket includes is on you.</li>
+            <li><b>If you win:</b> we'll email you. Reply within 48 hours to claim your seat, or we'll draw another winner. We'll only share your first name if you say it's okay.</li>
+            <li><b>If plans change:</b> if a big night is canceled or moved, winners keep a free seat at the new date or the next big night.</li>
+            <li><b>The fine print:</b> run by Moms Outside, Columbus, Ohio. Void where prohibited. Not sponsored by Eventbrite, TikTok or any other platform. Questions: <a href="mailto:hello@momsoutside.com">hello@momsoutside.com</a>.</li>
+          </ul>
+        </details>
+        <details><summary>What if money's tight this month?</summary><p>Moms in our community chip in so every mom can come. Reply to any Moms Outside email with the word "seat", no questions asked. Seats on us are limited each night. If this one's spoken for, we'll hold your place for the next. Want to help? Add a $5 Pay it forward ticket when you buy yours. Every $45 gives a mom a seat on us.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="lockup">
+      <h2>MOMS</h2>
+      <span class="script" aria-hidden="true">Outside</span>
+    </div>
+    <div class="f-rule"></div>
+    <p class="cap f-tag">Columbus, Ohio · Est. 2026</p>
+    <svg class="f-seal" viewBox="0 0 230 230" role="img" aria-label="Moms Outside seal">
+      <defs><path id="fseal" d="M115,115 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs>
+      <circle cx="115" cy="115" r="110" fill="none" stroke="#F8DCE3" stroke-width="1.5"/>
+      <circle cx="115" cy="115" r="66" fill="none" stroke="#B4A64B" stroke-width="1"/>
+      <text style="font-size:13px" fill="#F8DCE3"><textPath href="#fseal" textLength="536" lengthAdjust="spacing">MOMS OUTSIDE · COLUMBUS, OHIO · EST. 2026 ·&#160;</textPath></text>
+      <text x="115" y="134" text-anchor="middle" style="font-family:Italiana,serif;font-size:54px;letter-spacing:3px" fill="#98A8D9">MO</text>
+    </svg>
+    <div class="meta">
+      <p class="cap">Go be too much.</p>
+      <p>Hosted by Courtni Antoinette · <a href="https://www.tiktok.com/@courtnidiscovrs">@courtnidiscovrs</a></p>
+      <p>Questions? <a href="mailto:hello@momsoutside.com">hello@momsoutside.com</a></p>
+      <p>© 2026 Moms Outside</p>
+    </div>
+  </div>
+</footer>
+<a href="#top" class="to-top" id="to-top" aria-label="Back to top"><span aria-hidden="true">&#8593;</span></a>
+
+<script>
+  // Paste each meetup's Eventbrite link here once it's live. Empty = button scrolls to the list form.
+  const TICKET_LINKS = { jan: "", feb: "", mar: "", apr: "" };
+
+  const form = document.getElementById("waitlist-form");
+  const msg = document.getElementById("form-msg");
+  document.querySelectorAll("[data-ticket]").forEach(a => {
+    const key = a.dataset.ticket;
+    if (TICKET_LINKS[key]) {
+      a.href = TICKET_LINKS[key]; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Get tickets";
+      const w = document.querySelector('[data-wait="' + key + '"]'); if (w) w.hidden = true; // shown again only if a night sells out
+    } else {
+      // not on sale yet: one honest button that sends people to the email list
+      a.textContent = "Keep me in the loop"; a.href = "#join";
+      const w = document.querySelector('[data-wait="' + key + '"]'); if (w) w.hidden = true;
+    }
+  });
+
+  document.querySelectorAll('a[href="#drawing-rules"]').forEach(a => a.addEventListener("click", () => { document.getElementById("drawing-rules").open = true; }));
+
+  const toTop = document.getElementById("to-top");
+  const onScroll = () => toTop.classList.toggle("show", window.scrollY > 600);
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  toTop.addEventListener("click", (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById("join-btn");
+    btn.disabled = true;
+    const show = (text) => { msg.textContent = text; msg.hidden = false; };
+    try {
+      const res = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      show("You're on the list. Watch your inbox for early access.");
+    } catch (err) {
+      show("This preview can't save sign-ups yet. The form goes live once the site is on the Moms Outside domain.");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
