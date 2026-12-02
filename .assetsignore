@@ -3,3 +3,4 @@ netlify.toml
 wrangler.jsonc
 .assetsignore
 .DS_Store
+.github
