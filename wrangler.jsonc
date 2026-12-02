@@ -1,5 +1,6 @@
 {
   "name": "momsoutside-site",
   "compatibility_date": "2025-11-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": "." },
+  "observability": { "enabled": false }
 }
