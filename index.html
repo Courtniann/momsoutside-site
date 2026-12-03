@@ -495,19 +495,17 @@ h2 .script { font-size: 1.15em; }
         <h2 style="margin-top:12px">Hear about new dates <span class="script">first</span></h2>
         <p class="sub">First word on new dates as soon as they're booked, and the waitlist for sold-out meetups. Plus, before each big night, we draw 4 moms from the list to win a free seat.</p>
       </div>
-      <form name="waitlist" method="POST" data-netlify="true" netlify-honeypot="company" id="waitlist-form">
+      <form action="https://app.kit.com/forms/10276597/subscriptions" method="POST" id="waitlist-form">
         <div class="form-in">
-          <input type="hidden" name="form-name" value="waitlist">
           <p class="hidden-field"><label for="company">Leave this empty</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></p>
           <div class="field">
             <label for="first-name">First name</label>
-            <input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+            <input id="first-name" name="fields[first_name]" type="text" autocomplete="given-name" required>
           </div>
           <div class="field">
             <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
+            <input id="email" name="email_address" type="email" autocomplete="email" required>
           </div>
-          <input type="hidden" name="events" value="All dates">
           <button class="btn btn-solid" type="submit" id="join-btn">Keep me in the loop</button>
           <p class="form-msg" id="form-msg" role="status" hidden></p>
           <p class="form-note">Only Moms Outside news. Unsubscribe anytime.</p>
@@ -610,17 +608,22 @@ h2 .script { font-size: 1.15em; }
     const btn = document.getElementById("join-btn");
     btn.disabled = true;
     const show = (text) => { msg.textContent = text; msg.hidden = false; };
+    if (form.company.value) { form.reset(); show("You're almost on the list! Check your email to confirm."); btn.disabled = false; return; }
+    const data = new FormData(form); data.delete("company");
     try {
-      const res = await fetch("/", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form)).toString()
-      });
-      if (!res.ok) throw new Error(res.status);
+      let ok = true;
+      try {
+        const res = await fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } });
+        const j = await res.json().catch(() => ({}));
+        ok = res.ok && j.status !== "failed";
+      } catch (corsErr) {
+        await fetch(form.action, { method: "POST", body: data, mode: "no-cors" });
+      }
+      if (!ok) throw new Error("kit");
       form.reset();
-      show("You're on the list. Watch your inbox for early access.");
+      show("You're almost on the list! Check your email and tap the confirm button.");
     } catch (err) {
-      show("This preview can't save sign-ups yet. The form goes live once the site is on the Moms Outside domain.");
+      show("Something went wrong. Please try again, or email hello@momsoutside.com.");
     } finally {
       btn.disabled = false;
     }
